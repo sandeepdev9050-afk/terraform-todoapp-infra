@@ -1,4 +1,4 @@
-name: "Dhondhu Maharaj"
+name: "sandeep Maharaj"
 
 on:
   push:
@@ -10,7 +10,7 @@ on:
 jobs:
   DhondhuMaharaj:
     name: Dhondhu Maharaj
-    runs-on: dhondhu-maharaj
+    runs-on: sandeep maharaj
     steps:
       - name: Dhondhu Maharaj Rocks!
         run: echo Dhondhu Maharaj
