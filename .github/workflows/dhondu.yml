@@ -10,11 +10,7 @@ on:
 jobs:
   DhondhuMaharaj:
     name: Dhondhu Maharaj
-    runs-on: sandeep maharaj
-
+    runs-on: dhondhu-maharaj
     steps:
       - name: Dhondhu Maharaj Rocks!
-        shell: powershell
-        run: |
-          Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass -Force
-          echo "Dhondhu Maharaj"
+        run: echo Dhondhu Maharaj
